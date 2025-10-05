@@ -1,0 +1,2 @@
+This is an Arduino project that includes an Arduino Uno, a character LCD, a keypad, and a reset button.
+The code works as follows: a random four-digit number is displayed on the LCD. The user enters it using the keypad, and the typing time is measured.
